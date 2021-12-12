@@ -1,0 +1,12 @@
+modLoader="javafml"
+loaderVersion="[38,)"
+issueTrackerURL="https://github.com/Draylar/snowdrift"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/snowdrift"
+license="MMPL-J 1.0"
+[[mods]]
+modId="snowdrift"
+version="${version}"
+displayName="Snowdrift"
+logoFile="icon.png"
+authors="Draylar"
+description="Piles of snow build up during snowstorms and then slowly melt afterwards."

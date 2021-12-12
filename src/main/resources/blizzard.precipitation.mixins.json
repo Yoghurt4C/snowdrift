@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "draylar.snowdrift.mixins",
+  "plugin": "draylar.snowdrift.mixins.plugins.BlizzardPrecipitationMixinPlugin",
+  "compatibilityLevel": "JAVA_16",
+  "mixins": [
+    "BlizzardLevelPropertiesMixin"
+  ],
+  "minVersion": "0.7",
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
