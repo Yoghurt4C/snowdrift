@@ -4,7 +4,7 @@
   "plugin": "draylar.snowdrift.mixins.plugins.BlizzardMixinPlugin",
   "compatibilityLevel": "JAVA_8",
   "mixins": [
-    "BlizzardBiomeMixin"
+    "BlizzardLevelPropertiesMixin"
   ],
   "injectors": {
     "defaultRequire": 1

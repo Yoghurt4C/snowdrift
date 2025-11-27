@@ -3,7 +3,6 @@
   "package": "draylar.snowdrift.mixins",
   "compatibilityLevel": "JAVA_8",
   "mixins": [
-    "BiomeAccessor"
   ],
   "injectors": {
     "defaultRequire": 1

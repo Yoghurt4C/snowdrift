@@ -1,15 +1,16 @@
 package draylar.snowdrift.logic;
 
 import draylar.snowdrift.Snowdrift;
-import draylar.snowdrift.mixins.BiomeAccessor;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
 import net.minecraft.block.SnowBlock;
+import net.minecraft.registry.entry.RegistryEntry;
 import net.minecraft.server.world.ServerWorld;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.ChunkPos;
 import net.minecraft.util.math.Direction;
 import net.minecraft.world.Heightmap;
+import net.minecraft.world.biome.Biome;
 import net.minecraft.world.chunk.Chunk;
 
 import java.util.ArrayList;
@@ -36,7 +37,8 @@ public class SnowIncrementer {
         BlockPos topPos = world.getTopPosition(Heightmap.Type.MOTION_BLOCKING, basePos);
         BlockState topState = world.getBlockState(topPos);
 
-        if (((BiomeAccessor) (Object) world.getBiomeAccess().getBiome(topPos)).callGetTemperature(topPos) > MAX_SNOW_TEMP) {
+        RegistryEntry<Biome> be = world.getBiome(topPos);
+        if (be.value().getTemperature() > MAX_SNOW_TEMP) {
             return;
         }
 

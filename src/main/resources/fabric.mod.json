@@ -27,7 +27,6 @@
   },
   "mixins": [
     "blizzard.mixins.json",
-    "blizzard.precipitation.mixins.json",
     "snowdrift.mixins.json"
   ],
   "depends": {

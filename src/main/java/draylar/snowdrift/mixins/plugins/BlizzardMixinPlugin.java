@@ -11,12 +11,12 @@ import java.util.Set;
 public class BlizzardMixinPlugin implements IMixinConfigPlugin {
     @Override
     public boolean shouldApplyMixin(String targetClassName, String mixinClassName) {
-        return Snowdrift.CONFIG.enableBlizzard;
+        return Snowdrift.CONFIG.constantSnow;
     }
 
     @Override
     public void postApply(String targetClassName, ClassNode targetClass, String mixinClassName, IMixinInfo mixinInfo) {
-        Snowdrift.LOGGER.info("[Snowdrift] \"Blizzard\" functionality enabled. Enjoy the Winter Wonderland!");
+        Snowdrift.LOGGER.info("[Snowdrift] Blizzard's Eternal Snowfall functionality enabled. Enjoy the Winter Wonderland!");
     }
 
     @Override
